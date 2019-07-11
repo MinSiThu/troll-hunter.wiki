@@ -18,3 +18,4 @@
 * [Event-Handling](https://github.com/MinSiThu/troll-hunter/wiki/Event-Handling)
 * [Conditional-Rendering](https://github.com/MinSiThu/troll-hunter/wiki/Conditional-Rendering)
 * [Looping-&-Templating](https://github.com/MinSiThu/troll-hunter/wiki/Looping-&-Templating)
+* [Docs](https://github.com/MinSiThu/troll-hunter/wiki/Docs)
