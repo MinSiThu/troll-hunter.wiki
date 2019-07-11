@@ -5,6 +5,12 @@ Using npm,
 npm install --save troll-hunter
 ```
 
+cdn installation
+```javascript
+<script src="https://unpkg.com/troll-hunter@1.1.1/trollhunter.min.js"></script>
+```
+
+
 Using script tag,
 ```html
 <script src="./...path/trollhunter.min.js"></script>
