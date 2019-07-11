@@ -5,11 +5,14 @@
 ## main features
 * Reactive
 * HTML template system
-* very lightweight
-* easy to learn
+* **better SEO** than React,Vue
+* Combination with any server-side framework
+* Very lightweight
+* Easy to learn
 
 > **Star this repository if you support our hard work!**
 
 ### Step by Step Tutorials
 * [Text Interolation](https://github.com/MinSiThu/troll-hunter/wiki/Text-Interpolation)
 * [Event-Handling](https://github.com/MinSiThu/troll-hunter/wiki/Event-Handling)
+* [Conditional-Rendering](https://github.com/MinSiThu/troll-hunter/wiki/Conditional-Rendering)
