@@ -10,6 +10,7 @@ let state = {
 let app = new TrollHunter(state);
 app.init();
 ```
+**_init_** is used when you want to start text interpolation
 
 Set **_var_** attribute of h1 element in html.
 ```html
