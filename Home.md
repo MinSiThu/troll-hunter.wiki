@@ -7,3 +7,5 @@
 * HTML template system
 * very lightweight
 * easy to learn
+
+> Star Us if you appreciate our hard work!
