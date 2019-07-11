@@ -8,4 +8,4 @@
 * very lightweight
 * easy to learn
 
-> Star Us if you appreciate our hard work!
+> Star this repository if you appreciate our hard work!
