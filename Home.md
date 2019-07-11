@@ -13,6 +13,7 @@
 > **Star this repository if you support our hard work!**
 
 ### Step by Step Tutorials
+* [Installation](https://github.com/MinSiThu/troll-hunter/wiki/Installation)
 * [Text Interpolation](https://github.com/MinSiThu/troll-hunter/wiki/Text-Interpolation)
 * [Event-Handling](https://github.com/MinSiThu/troll-hunter/wiki/Event-Handling)
 * [Conditional-Rendering](https://github.com/MinSiThu/troll-hunter/wiki/Conditional-Rendering)
