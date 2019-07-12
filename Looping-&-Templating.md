@@ -19,5 +19,5 @@ app.setTemplates(templates);
 
 In html file,
 ```html
-<div for="people" template="peopleProfile"></div>
+<div loop="people" template="peopleProfile"></div>
 ```
