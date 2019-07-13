@@ -9,6 +9,7 @@
 * Combination with any server-side framework
 * Very lightweight
 * Easy to learn
+* Component system
 
 > **Star this repository if you support our hard work!**
 
