@@ -10,9 +10,9 @@ TrollHunter.createComponent({
    data:{
       message:"Troll Hunter App!"
    },
-   template(){
+   template(state){
       return `
-         <h1>${this.state.message}</h1>
+         <h1>${state.message}</h1>
       `
    }
 })
