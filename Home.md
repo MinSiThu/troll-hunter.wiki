@@ -10,6 +10,7 @@
 * Very lightweight
 * Easy to learn
 * Component system
+* Easy Deployment
 
 > **Star this repository if you support our hard work!**
 
@@ -21,3 +22,4 @@
 * [Looping-&-Templating](https://github.com/MinSiThu/troll-hunter/wiki/Looping-&-Templating)
 * [Docs](https://github.com/MinSiThu/troll-hunter/wiki/Docs)
 * [Troll-Hunter-Component](https://github.com/MinSiThu/troll-hunter/wiki/Troll-Hunter-Component)
+* [Troll-Server](https://github.com/MinSiThu/troll-hunter/wiki/Troll-Server)
