@@ -7,7 +7,7 @@ npm install --save troll-hunter
 
 cdn installation
 ```javascript
-<script src="https://unpkg.com/troll-hunter@1.3.1/trollhunter.min.js"></script>
+<script src="https://unpkg.com/troll-hunter@1.3.2/trollhunter.min.js"></script>
 ```
 
 
